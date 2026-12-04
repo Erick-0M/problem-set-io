@@ -1,0 +1,15 @@
+\begin{tabular}{lll}
+\toprule
+ & Full sample (\(T=1000\)) & 100 auctions \\
+\midrule
+Frequency cutoff \(c\) & 9.11 & 7.22 \\
+Frequency grid & \(\Delta t = 0.01\) on \([-20,20]\) & \(\Delta t = 0.01\) on \([-20,20]\) \\
+Quadrature in \(v\) & cumulative trapezoid & cumulative trapezoid \\
+Quadrature in the inversion & trapezoid over \([-c,c]\) & trapezoid over \([-c,c]\) \\
+Grid for \(U\) & 401 points on \([-1,1]\) & 401 points on \([-1,1]\) \\
+Grid for \(X\) & 501 points on \([-0.74,1.62]\) & same \\
+Taper \(w(x)\) & \((1-x^2)^3\) & \((1-x^2)^3\) \\
+Small-denominator safeguard & \(|\cdot|\ge \delta=T^{-1/2}\), phase kept & \(|\cdot|\ge \delta=T^{-1/2}\), phase kept \\
+Corrections & \(\mathrm{Re}\), clip at 0, renormalise & same \\
+\bottomrule
+\end{tabular}
